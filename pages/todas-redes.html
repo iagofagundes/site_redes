@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang='pt-BR'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>Todas as redes | SENAI</title>
+  <link rel='stylesheet' href='../css/detail.css'>
+  <link href='https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap' rel='stylesheet'>
+</head>
+<body>
+  <header class='global-header'>
+    <a class='global-brand' href='../index.html'><img src='../img/logo_senai.png' alt='SENAI'><span></span><strong>REDES<small>CIBERSISTEMAS PARA AUTOMAÇÃO</small></strong></a>
+    <nav class="desktop-nav" aria-label='Navegação principal'><a href='../index.html#inicio'>Início</a><a href='todas-redes.html'>Todas as redes</a><a href="guia-de-redes.html">Guia de redes</a><a href='campo.html'>Campo</a><a href='industria-4-0.html'>Indústria 4.0</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></summary><nav aria-label="Menu de navegação"><a href='../index.html#inicio'>Início</a><a href='todas-redes.html'>Todas as redes</a><a href="guia-de-redes.html">Guia de redes</a><a href='campo.html'>Campo</a><a href='industria-4-0.html'>Indústria 4.0</a></nav></details> <a class="github-link" href="https://github.com/iagofagundes" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub de Iago Fagundes" title="GitHub de Iago Fagundes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.31-1.68-1.31-1.68-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.79 2.75 1.27 3.42.97.11-.76.41-1.27.75-1.57-2.61-.3-5.35-1.31-5.35-5.82 0-1.29.46-2.34 1.21-3.17-.12-.3-.52-1.5.12-3.12 0 0 .99-.32 3.25 1.21a11.3 11.3 0 0 1 5.92 0c2.26-1.53 3.25-1.21 3.25-1.21.64 1.62.24 2.82.12 3.12.76.83 1.21 1.88 1.21 3.17 0 4.52-2.74 5.52-5.36 5.81.42.36.79 1.08.79 2.18 0 1.57-.01 2.84-.01 3.22 0 .31.21.68.81.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+  </header>
+
+  <main>
+    <section class='network-overview-hero'>
+      <div><div class='kicker'>GUIA DE REDES</div><h1>Redes de automação<br><span>em um só lugar.</span></h1><p>Veja como Ethernet, Wi-Fi, fibra e os protocolos industriais entram na automação. Cada ficha mostra o que a tecnologia faz e onde costuma ser usada.</p></div>
+      <img src='../assets/industrial-network-lab.png' alt='Laboratório industrial com sensores, switches, painel de controle e conexão em nuvem'>
+    </section>
+
+    <section class='page-content network-overview'>
+      <div class='intro-grid'><div><div class='kicker'>ANTES DE ESCOLHER</div><h2>Qual rede usar?<br><span>Depende do processo.</span></h2></div><div><p>Não existe uma rede para tudo. A escolha depende da distância, do ambiente, do tempo de resposta e dos dados que o processo precisa transmitir.</p></div></div>
+    </section>
+
+    <section class='all-network-details' id='all-network-details'>
+      <div class='kicker'>CONHEÇA AS TECNOLOGIAS</div>
+      <h2>Veja como cada rede<br><span>funciona na prática.</span></h2>
+      <p class='all-network-lead'>Nas fichas, você encontra como cada rede funciona, onde é usada e o que considerar antes de escolher.</p>
+      <div id='all-network-list'>
+        <article class='network-detail' id='ethernet'>
+          <div class='network-detail-head'>
+            <span>01 · Rede local · IEEE 802.3</span>
+            <h3>Ethernet</h3>
+            <img class='network-detail-image' src='../assets/connectors/rj45.jpg' alt='Conectores RJ45 transparentes vistos de vários ângulos' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:Conectores_RJ-45.jpg' target='_blank' rel='noopener'>Foto: Emilio J. Rodríguez Posada · CC BY-SA 4.0</a>
+            <p>A Ethernet liga computadores, servidores, switches e equipamentos industriais em redes locais. É uma das tecnologias mais comuns nesse tipo de conexão.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa par trançado UTP ou STP nas categorias Cat5e, Cat6 e Cat6A. Para distâncias maiores, usa fibra óptica. Os conectores mais comuns são RJ45, LC e SC; a topologia típica é a estrela.</p></div>
+            <div><strong>Sinal e energia</strong><p>No cobre, transporta sinais elétricos; na fibra, pulsos luminosos. PoE pode levar energia e dados pelo mesmo cabo. A blindagem ajuda a reduzir interferências eletromagnéticas.</p></div>
+            <div><strong>Troca de dados</strong><p>Os dispositivos são identificados por endereços MAC. Os dados são organizados em quadros com origem, destino, payload e verificação CRC. Em switches modernos, a comunicação é full-duplex.</p></div>
+            <div><strong>Desempenho e uso</strong><p>As velocidades comuns vão de 10 Mbps a 10 Gbps ou mais. O segmento de cobre costuma ter 100 m. Atua em redes locais, supervisão, controle e integração.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>1–10 Gbps</span>
+            <span>100 m em cobre</span>
+            <span>Topologia estrela</span>
+            <span>MAC + CRC</span>
+          </div>
+        </article>
+        <article class='network-detail' id='wifi'>
+          <div class='network-detail-head'>
+            <span>02 · Rede local · IEEE 802.11</span>
+            <h3>Wi-Fi</h3>
+            <img class='network-detail-image' src='../assets/connectors/wifi-router.jpg' alt='Parte traseira de um roteador Wi-Fi com cabos Ethernet conectados' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:ResidentialGatewayCloseup.jpg' target='_blank' rel='noopener'>Foto: Raysonho · CC0</a>
+            <p>O Wi-Fi conecta dispositivos por rádio, sem cabos. É prático quando os equipamentos precisam de mobilidade ou não podem ser ligados por fio.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa antenas e Access Points. O ponto de acesso normalmente se conecta à rede por Ethernet. Pode operar em infraestrutura ou em malha (Mesh).</p></div>
+            <div><strong>Sinal e energia</strong><p>Trabalha nas bandas de 2,4, 5 e 6 GHz, conforme o padrão. A transmissão usa modulação de ondas eletromagnéticas e os APs podem receber energia por PoE.</p></div>
+            <div><strong>Troca de dados</strong><p>Usa CSMA/CA: os dispositivos verificam o canal antes de transmitir. Confirmações e retransmissões ajudam quando há perda ou interferência.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Wi-Fi 4, 5, 6, 6E e 7 oferecem capacidades diferentes. Distância depende de potência, antena e obstáculos; é comum em supervisão e monitoramento.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>2,4 / 5 / 6 GHz</span>
+            <span>Variável</span>
+            <span>CSMA/CA</span>
+            <span>Mobilidade</span>
+          </div>
+        </article>
+        <article class='network-detail' id='fibra'>
+          <div class='network-detail-head'>
+            <span>03 · Rede local · backbone</span>
+            <h3>Fibra óptica</h3>
+            <img class='network-detail-image' src='../assets/connectors/fibra-lc.jpg' alt='Par de conectores LC em um cabo de fibra óptica laranja' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:LC-optical-fiber-connector-hdr-0a.jpg' target='_blank' rel='noopener'>Foto: Adamantios · CC BY-SA 3.0</a>
+            <p>A fibra transmite dados em pulsos de luz. É uma boa opção para longas distâncias, alta capacidade ou locais com muito ruído elétrico.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>A multimodo tem núcleo maior e atende distâncias menores. A monomodo tem núcleo menor e alcança dezenas de quilômetros. Conectores comuns: LC, SC e ST.</p></div>
+            <div><strong>Sinal e energia</strong><p>LEDs ou lasers transformam dados em pulsos luminosos. A fibra não transporta energia elétrica junto dos dados, exigindo alimentação separada nos equipamentos.</p></div>
+            <div><strong>Troca de dados</strong><p>A fibra não possui um MAC próprio; usa a tecnologia que está sobre ela, como Ethernet. Quando há Ethernet, os quadros têm endereços MAC e CRC.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Pode suportar 1, 10, 40, 100 Gbps ou mais. É indicada para backbone, interligação de prédios e ambientes com muita interferência.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>1–100 Gbps+</span>
+            <span>Dezenas de km</span>
+            <span>LC · SC · ST</span>
+            <span>Imune a EMI</span>
+          </div>
+        </article>
+        <article class='network-detail' id='profinet'>
+          <div class='network-detail-head'>
+            <span>04 · Controle industrial · Ethernet</span>
+            <h3>PROFINET</h3>
+            <img class='network-detail-image' src='../assets/connectors/m12.jpg' alt='Conjunto de conectores industriais circulares M12' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:M12_-_A.jpg' target='_blank' rel='noopener'>Foto: Riep · CC BY-SA 4.0</a>
+            <p>O PROFINET usa Ethernet industrial para ligar controladores a sensores, atuadores, inversores e outros dispositivos de campo.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa Ethernet industrial de par trançado blindado, conectores RJ45 ou M12 e topologias estrela, linha e anel. Fibra pode ser usada em instalações específicas.</p></div>
+            <div><strong>Sinal e energia</strong><p>Transmite por sinais elétricos ou ópticos. Blindagem e aterramento são importantes para reduzir ruído; equipamentos industriais suportam vibração e ambientes agressivos.</p></div>
+            <div><strong>Troca de dados</strong><p>Mantém a base Ethernet, mas organiza a comunicação em classes: RT para respostas rápidas e IRT para sincronização isócrona.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Velocidades comuns de 100 Mbps e 1 Gbps. Atua principalmente no controle e nos dispositivos de campo, com resposta previsível.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>100 Mbps / 1 Gbps</span>
+            <span>RT e IRT</span>
+            <span>Linha · estrela · anel</span>
+            <span>Controle</span>
+          </div>
+        </article>
+        <article class='network-detail' id='ethernetip'>
+          <div class='network-detail-head'>
+            <span>05 · Controle industrial · CIP</span>
+            <h3>EtherNet/IP</h3>
+            <img class='network-detail-image' src='../assets/connectors/plc-cabinet.jpg' alt='Painel industrial aberto com CLPs, módulos e equipamentos de controle' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:PLC_Cabinet_for_centrifugal_compressor.JPG' target='_blank' rel='noopener'>Foto: DWI · CC BY-SA 3.0</a>
+            <p>O EtherNet/IP combina Ethernet e o protocolo CIP para trocar dados entre controladores e outros equipamentos de automação.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Pode usar cobre ou fibra óptica, RJ45 ou M12, em topologias estrela, linha ou anel. É comum em sistemas de automação de fábricas.</p></div>
+            <div><strong>Sinal e energia</strong><p>Usa sinais elétricos ou ópticos da Ethernet. A alimentação normalmente é separada, embora PoE possa existir em equipamentos compatíveis.</p></div>
+            <div><strong>Troca de dados</strong><p>O CIP organiza objetos e serviços. TCP atende mensagens explícitas; UDP é usado quando a comunicação precisa de menor latência.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Normalmente opera em 100 Mbps ou 1 Gbps. Atua em controle, supervisão e integração, dependendo da arquitetura da rede.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>100 Mbps / 1 Gbps</span>
+            <span>TCP + UDP</span>
+            <span>CIP</span>
+            <span>Controle</span>
+          </div>
+        </article>
+        <article class='network-detail' id='modbus-rtu'>
+          <div class='network-detail-head'>
+            <span>06 · Campo · comunicação serial</span>
+            <h3>Modbus RTU</h3>
+            <img class='network-detail-image' src='../assets/connectors/rs485-converter.jpg' alt='Conversor industrial isolado para interfaces RS-232, RS-422 e RS-485' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:USB_to_Isolated_RS-232-422-485_Converter_Make_ICP_con.JPG' target='_blank' rel='noopener'>Foto: S.J. de Waard · CC BY-SA 4.0</a>
+            <p>O Modbus RTU é um protocolo serial simples, usado para conectar controladores, sensores, medidores e inversores.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa par trançado e interfaces RS-485 ou RS-232. No RS-485, a topologia mais comum é o barramento linear com terminação adequada.</p></div>
+            <div><strong>Sinal e energia</strong><p>O RS-485 usa sinal diferencial nos fios A e B. A alimentação normalmente é separada; blindagem e aterramento ajudam em ambientes ruidosos.</p></div>
+            <div><strong>Troca de dados</strong><p>O mestre inicia a comunicação e os escravos respondem. A mensagem traz endereço, código de função, dados e CRC de 16 bits.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Velocidades comuns: 9.600, 19.200, 38.400 e 115.200 bit/s. Em condições adequadas, o RS-485 chega a aproximadamente 1.200 m.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>9,6–115,2 kbit/s</span>
+            <span>Até 1.200 m</span>
+            <span>Mestre-escravo</span>
+            <span>CRC-16</span>
+          </div>
+        </article>
+        <article class='network-detail' id='profibus-dp'>
+          <div class='network-detail-head'>
+            <span>07 · Campo · RS-485</span>
+            <h3>PROFIBUS DP</h3>
+            <img class='network-detail-image' src='../assets/connectors/profibus-db9.jpg' alt='Conector PROFIBUS DB9 aberto com dois cabos roxos e terminais internos' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:0x-pb-stecker-offen.jpg' target='_blank' rel='noopener'>Foto: Oxensepp · CC BY-SA 2.0 DE</a>
+            <p>O PROFIBUS DP liga controladores a módulos de entrada e saída e a outros equipamentos de campo.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa cabo de par trançado blindado, conectores DB9 e topologia de barramento. Resistores de terminação ficam nas extremidades.</p></div>
+            <div><strong>Sinal e energia</strong><p>A comunicação é diferencial, baseada em RS-485. A alimentação dos dispositivos costuma ser fornecida separadamente.</p></div>
+            <div><strong>Troca de dados</strong><p>O mestre controla o ciclo e consulta os escravos. Os quadros têm endereçamento, dados e mecanismos de detecção de erros.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Pode chegar a 12 Mbps. A distância varia com a velocidade: cerca de 1.200 m em 9,6 kbit/s e 100 m em 12 Mbps.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>Até 12 Mbps</span>
+            <span>100–1.200 m</span>
+            <span>Barramento</span>
+            <span>Campo e controle</span>
+          </div>
+        </article>
+        <article class='network-detail' id='hart'>
+          <div class='network-detail-head'>
+            <span>08 · Instrumentação · 4–20 mA</span>
+            <h3>HART</h3>
+            <img class='network-detail-image' src='../assets/connectors/hart-transmitter.jpg' alt='Transmissor industrial de pressão com visor digital' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:Pressure_transmitter_with_LCD_display.jpg' target='_blank' rel='noopener'>Foto: Bitjungle · CC BY-SA 4.0</a>
+            <p>O HART acrescenta comunicação digital ao sinal analógico de 4–20 mA. Assim, o instrumento transmite a medição e também recebe configurações e comandos de diagnóstico.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>O HART tradicional aproveita os cabos do circuito de 4–20 mA, com cabos de instrumentação e bornes próprios.</p></div>
+            <div><strong>Sinal e energia</strong><p>Usa modulação FSK Bell 202 sobre o sinal de corrente. Dependendo do instrumento, a alimentação vem do próprio laço.</p></div>
+            <div><strong>Troca de dados</strong><p>Trabalha com comunicação mestre-escravo. As mensagens têm endereço, comando, dados e verificação de erros.</p></div>
+            <div><strong>Desempenho e uso</strong><p>A taxa digital tradicional é 1.200 bit/s. É usado para monitoramento e configuração sem perder a variável analógica principal.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>1.200 bit/s</span>
+            <span>4–20 mA + FSK</span>
+            <span>Mestre-escravo</span>
+            <span>Instrumentação</span>
+          </div>
+        </article>
+        <article class='network-detail' id='io-link'>
+          <div class='network-detail-head'>
+            <span>09 · Campo · sensor inteligente</span>
+            <h3>IO-Link</h3>
+            <img class='network-detail-image' src='../assets/connectors/io-link-sensor.jpg' alt='Sensor industrial de proximidade indutivo com corpo metálico' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:Inductive_proximity_sensor.jpg' target='_blank' rel='noopener'>Foto: Ekbsensor · CC BY-SA 4.0</a>
+            <p>O IO-Link liga cada sensor ao mestre e permite ler medições, configurações, identificação e diagnósticos.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa cabos comuns de três ou cinco condutores e conectores M5, M8 ou M12. Cada dispositivo se liga a uma porta do mestre por uma conexão ponto a ponto.</p></div>
+            <div><strong>Sinal e energia</strong><p>Os sinais digitais trabalham em 24 V. O mesmo cabo pode levar alimentação e dados para o dispositivo.</p></div>
+            <div><strong>Troca de dados</strong><p>O mestre controla a troca e recebe dados de processo, configuração e diagnóstico, além de verificar erros.</p></div>
+            <div><strong>Desempenho e uso</strong><p>COM1: 4,8 kbit/s; COM2: 38,4 kbit/s; COM3: 230,4 kbit/s. O cabo convencional chega a 20 m.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>Até 230,4 kbit/s</span>
+            <span>20 m</span>
+            <span>Ponto a ponto</span>
+            <span>Diagnóstico</span>
+          </div>
+        </article>
+        <article class='network-detail' id='ethercat'>
+          <div class='network-detail-head'>
+            <span>10 · Controle de movimento · Ethernet</span>
+            <h3>EtherCAT</h3>
+            <img class='network-detail-image' src='../assets/connectors/ethercat-switch.jpg' alt='Switch Ethernet industrial para montagem em trilho DIN' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:Eks_Medienkonverter2_Industrial_Ethernet_Switch.jpg' target='_blank' rel='noopener'>Foto: eks Engel GmbH &amp; Co. KG · CC BY-SA 3.0 DE</a>
+            <p>O EtherCAT é usado em robôs, máquinas CNC e acionamentos que precisam manter vários dispositivos sincronizados.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa cabos Ethernet de par trançado, RJ45 ou M12. Pode formar linha, árvore, estrela ou anel, conectando dispositivos em sequência.</p></div>
+            <div><strong>Sinal e energia</strong><p>Usa sinais Ethernet elétricos ou fibra em implementações específicas. A alimentação normalmente é separada.</p></div>
+            <div><strong>Troca de dados</strong><p>O mestre envia um quadro que percorre a rede. Cada dispositivo lê e insere seus dados diretamente durante a passagem.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Opera normalmente a 100 Mbps e pode sincronizar equipamentos em microssegundos. Atua em controle de movimento e automação de máquinas.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>100 Mbps</span>
+            <span>100 m/segmento</span>
+            <span>Sincronização</span>
+            <span>Movimento</span>
+          </div>
+        </article>
+        <article class='network-detail' id='mqtt'>
+          <div class='network-detail-head'>
+            <span>11 · Indústria 4.0 · IIoT</span>
+            <h3>MQTT</h3>
+            <img class='network-detail-image' src='../assets/connectors/mqtt-servers.jpg' alt='Rack com diferentes servidores e equipamentos de rede' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:Rack_with_varoius_servers.jpg' target='_blank' rel='noopener'>Foto: Aaron Hall · CC BY-SA 2.0</a>
+            <p>No MQTT, os dispositivos publicam mensagens em tópicos, e os interessados assinam o que precisam receber. É comum em telemetria e IIoT.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Não define um cabo próprio. Pode funcionar sobre Ethernet, Wi-Fi, fibra óptica ou redes móveis disponíveis.</p></div>
+            <div><strong>Sinal e energia</strong><p>Usa a infraestrutura escolhida e herda dela as condições de ruído, cobertura, alimentação e segurança física.</p></div>
+            <div><strong>Troca de dados</strong><p>Um broker recebe mensagens publicadas em tópicos e entrega aos assinantes. Funciona sobre TCP/IP e oferece QoS 0, 1 e 2.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Não tem velocidade física própria nem determinismo rígido. É indicado para supervisão, telemetria, IIoT e comunicação com a nuvem.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>QoS 0–2</span>
+            <span>Broker</span>
+            <span>Publish / subscribe</span>
+            <span>IIoT</span>
+          </div>
+        </article>
+        <article class='network-detail' id='opcua'>
+          <div class='network-detail-head'>
+            <span>12 · Indústria 4.0 · integração</span>
+            <h3>OPC UA</h3>
+            <img class='network-detail-image' src='../assets/connectors/opcua-panel.jpg' alt='Painel industrial aberto com CLP, módulos de entrada e saída e componentes elétricos' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:PLC_Control_Panel.jpg' target='_blank' rel='noopener'>Foto: sirdle · CC BY-SA 2.0</a>
+            <p>O OPC UA organiza os dados para que equipamentos, supervisórios, controladores e sistemas de gestão possam interpretá-los da mesma forma.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Pode usar Ethernet, fibra óptica e redes sem fio. Funciona em redes locais e em sistemas conectados à internet.</p></div>
+            <div><strong>Sinal e energia</strong><p>Não define a camada física. Usa a infraestrutura disponível e acrescenta recursos como criptografia, autenticação e integridade.</p></div>
+            <div><strong>Troca de dados</strong><p>Trabalha em arquitetura cliente-servidor e também em publicação/assinatura. As informações são organizadas em nós, variáveis, objetos e métodos.</p></div>
+            <div><strong>Desempenho e uso</strong><p>A velocidade depende da rede. Atua em supervisão, gestão, integração de sistemas e Indústria 4.0.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>Cliente-servidor</span>
+            <span>Nós e objetos</span>
+            <span>Criptografia</span>
+            <span>Integração</span>
+          </div>
+        </article>
+        <article class='network-detail' id='asi'>
+          <div class='network-detail-head'>
+            <span>13 · Campo · sensores e atuadores</span>
+            <h3>AS-i</h3>
+            <img class='network-detail-image' src='../assets/connectors/asi-cable.jpg' alt='Cabo plano amarelo utilizado em redes AS-Interface' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:ASi_CABLE2.JPG' target='_blank' rel='noopener'>Foto: Ponchobonjo · domínio público</a>
+            <p>O AS-i conecta sensores e atuadores por um cabo plano amarelo, que pode levar energia e dados.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa cabo plano amarelo e conectores de perfuração que dispensam cortar o cabo. Aceita topologias linha, árvore e estrela.</p></div>
+            <div><strong>Sinal e energia</strong><p>A comunicação usa modulação de pulsos e o mesmo cabo fornece energia aos dispositivos, com proteção contra inversão de polaridade.</p></div>
+            <div><strong>Troca de dados</strong><p>O mestre consulta os dispositivos conectados. As mensagens têm endereço, dados e mecanismos de verificação.</p></div>
+            <div><strong>Desempenho e uso</strong><p>A velocidade clássica é 167 kbit/s e o segmento padrão chega a 100 m. Atua principalmente em sensores e atuadores.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>167 kbit/s</span>
+            <span>100 m</span>
+            <span>Cabo amarelo</span>
+            <span>Energia + dados</span>
+          </div>
+        </article>
+        <article class='network-detail' id='modbus-tcp'>
+          <div class='network-detail-head'>
+            <span>14 · Supervisão · Ethernet</span>
+            <h3>Modbus TCP</h3>
+            <img class='network-detail-image' src='../assets/connectors/modbus-tcp-switch.jpg' alt='Switch Ethernet com vários cabos de rede coloridos conectados' loading='lazy'>
+            <a class='network-image-credit' href='https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg' target='_blank' rel='noopener'>Foto: Raysonho · CC0</a>
+            <p>O Modbus TCP leva as mensagens Modbus por Ethernet e TCP/IP, facilitando a integração de equipamentos em uma rede local.</p>
+          </div>
+          <div class='network-detail-facts'>
+            <div><strong>Meio físico</strong><p>Usa cabo Ethernet de par trançado ou fibra óptica, conectores RJ45 ou ópticos e topologia estrela com switches industriais.</p></div>
+            <div><strong>Sinal e energia</strong><p>Transporta sinais elétricos no cobre ou luminosos na fibra. PoE pode ser usado quando os equipamentos permitem.</p></div>
+            <div><strong>Troca de dados</strong><p>O dispositivo é identificado por IP e porta TCP. A porta padrão é 502; a mensagem traz transação, protocolo, tamanho, unidade e dados.</p></div>
+            <div><strong>Desempenho e uso</strong><p>Opera em 10 Mbps, 100 Mbps, 1 Gbps ou mais. É comum em controle, supervisão e integração, mas não garante determinismo rígido.</p></div>
+          </div>
+          <div class='network-detail-specs'>
+            <span>Porta 502</span>
+            <span>Ethernet</span>
+            <span>100 Mbps+</span>
+            <span>Supervisão</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class='page-foot'><p>SENAI · Cibersistemas para Automação</p><a href='../index.html'>← voltar ao início</a></footer>
+</body>
+</html>

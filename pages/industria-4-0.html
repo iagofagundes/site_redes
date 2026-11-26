@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Indústria 4.0 | SENAI</title>
+    <link rel="stylesheet" href="../css/detail.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="global-header">
+        <a class="global-brand" href="../index.html"><img src="../img/logo_senai.png" alt="SENAI"><span></span><strong>REDES<small>CIBERSISTEMAS PARA AUTOMAÇÃO</small></strong></a>
+        <nav class="desktop-nav" aria-label="Navegação principal"><a href="../index.html#inicio">Início</a><a href="todas-redes.html">Todas as redes</a><a href="guia-de-redes.html">Guia de redes</a><a href="campo.html">Campo</a><a href="industria-4-0.html">Indústria 4.0</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></summary><nav aria-label="Menu de navegação"><a href="../index.html#inicio">Início</a><a href="todas-redes.html">Todas as redes</a><a href="guia-de-redes.html">Guia de redes</a><a href="campo.html">Campo</a><a href="industria-4-0.html">Indústria 4.0</a></nav></details> <a class="github-link" href="https://github.com/iagofagundes" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub de Iago Fagundes" title="GitHub de Iago Fagundes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.31-1.68-1.31-1.68-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.79 2.75 1.27 3.42.97.11-.76.41-1.27.75-1.57-2.61-.3-5.35-1.31-5.35-5.82 0-1.29.46-2.34 1.21-3.17-.12-.3-.52-1.5.12-3.12 0 0 .99-.32 3.25 1.21a11.3 11.3 0 0 1 5.92 0c2.26-1.53 3.25-1.21 3.25-1.21.64 1.62.24 2.82.12 3.12.76.83 1.21 1.88 1.21 3.17 0 4.52-2.74 5.52-5.36 5.81.42.36.79 1.08.79 2.18 0 1.57-.01 2.84-.01 3.22 0 .31.21.68.81.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+    </header>
+    <header class="site-head"><a class="site-brand" href="../index.html"><img class="site-logo" src="../img/logo_senai.png" alt="SENAI"><span class="site-divider"></span><span><strong>REDES</strong><em>CIBERSISTEMAS PARA AUTOMAÇÃO</em></span></a>
+        <nav class="site-nav"><a href="../index.html">Início</a><a href="guia-de-redes.html#locais">Redes locais</a><a
+                href="guia-de-redes.html#industriais">Protocolos industriais</a><a href="campo.html">Campo</a></nav><a
+            class="back-link" href="../index.html#mapa">← mapa</a>
+    </header>
+    <main>
+        <section class="page-hero">
+            <div class="kicker">04 / INTEGRAÇÃO</div>
+            <h1>Da máquina<br><span>aos sistemas de gestão.</span></h1>
+            <p>MQTT e OPC UA ajudam equipamentos e sistemas a trocar informações. O desafio é fazer esses dados chegarem com contexto, segurança e disponibilidade.</p>
+        </section>
+        <section class="page-content">
+            <div class="category-focus">
+                <div class="category-focus-heading">
+                    <p class="category-focus-label">FOCO DESTA PÁGINA</p>
+                    <h2>Defina o caminho do dado</h2>
+                </div>
+                <p>Decida quem pode acessar os dados, onde serão guardados e quais indicadores serão calculados. Defina também o que precisa continuar funcionando se a conexão com a nuvem cair.</p>
+            </div>
+            <div class="intro-grid">
+                <div>
+                    <div class="kicker">INDÚSTRIA 4.0</div>
+                    <h2>Mais do que<br><span>enviar dados.</span></h2>
+                </div>
+                <div>
+                    <p>Para usar os dados na Indústria 4.0, eles precisam ser confiáveis, organizados e seguros. MQTT e OPC UA ajudam sistemas diferentes a se entenderem; a arquitetura define o que cada um faz.</p>
+                    <div class="toc"><a href="#mqtt">01 MQTT</a><a href="#opcua">02 OPC UA</a><a href="#arquitetura">03
+                            Arquitetura</a></div>
+                </div>
+            </div>
+            <div class="topic" id="mqtt">
+                <div class="topic-lede"><span class="topic-number">01 / PUB-SUB</span>
+                    <h2>MQTT<br><span>distribui.</span></h2>
+                </div>
+                <div>
+                    <p>O dispositivo publica informações em tópicos; quem precisa delas assina esses tópicos. O broker
+                        recebe e distribui mensagens sem exigir conexão direta entre todos os participantes.</p>
+                    <div class="topic-body">
+                        <div class="info-card">
+                            <h3>Leve</h3>
+                            <p>Funciona sobre TCP/IP em redes Ethernet, Wi-Fi, fibra ou móveis. É eficiente para
+                                dispositivos e links limitados.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>QoS</h3>
+                            <p>Os níveis 0, 1 e 2 permitem escolher entre menor overhead e maior garantia de entrega.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="spec-strip">
+                        <div><strong>Broker</strong><span>centro das mensagens</span></div>
+                        <div><strong>Tópicos</strong><span>organizam o dado</span></div>
+                        <div><strong>QoS 0–2</strong><span>níveis de entrega</span></div>
+                        <div><strong>IIoT</strong><span>integração com nuvem</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="topic" id="opcua">
+                <div class="topic-lede"><span class="topic-number">02 / MODELO DE INFORMAÇÃO</span>
+                    <h2>OPC UA<br><span>organiza.</span></h2>
+                </div>
+                <div>
+                    <p>Em vez de expor apenas bytes, o OPC UA representa variáveis, objetos e métodos em um modelo de
+                        nós. Isso facilita que supervisórios, controladores e sistemas empresariais encontrem
+                        significado no dado.</p>
+                    <div class="topic-body">
+                        <div class="info-card">
+                            <h3>Seguro</h3>
+                            <p>Criptografia, autenticação e verificação de integridade fazem parte da arquitetura.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3>Flexível</h3>
+                            <p>Cliente-servidor e publicação/assinatura; usa a infraestrutura física disponível.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="topic" id="arquitetura">
+                <div class="topic-lede"><span class="topic-number">03 / LEITURA DE PROJETO</span>
+                    <h2>O que deve<br><span>ficar local?</span></h2>
+                </div>
+                <div>
+                    <p>Defina o papel de cada sistema e mantenha local o que precisa de resposta imediata. Indicadores de produção podem seguir para a gestão; funções de segurança precisam continuar operando na fábrica.</p>
+                    <div class="callout"><strong>Pergunta de projeto</strong>
+                        <p>Se a conexão com a nuvem cair, o processo continua seguro? A resposta ajuda a decidir o que
+                            precisa ser determinístico, local e redundante.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="page-foot">
+        <p>SENAI · Cibersistemas para Automação</p><a href="../index.html">← voltar ao início</a>
+    </footer>
+</body>
+
+</html>

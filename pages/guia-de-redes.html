@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Guia do SENAI sobre redes colaborativas, industriais e locais, com aplicações e exemplos.">
+    <title>Guia de redes | SENAI</title>
+    <link rel="stylesheet" href="../css/detail.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="catalog-page">
+    <header class="global-header">
+        <a class="global-brand" href="../index.html"><img src="../img/logo_senai.png" alt="SENAI"><span></span><strong>REDES<small>CIBERSISTEMAS PARA AUTOMAÇÃO</small></strong></a>
+        <nav class="desktop-nav" aria-label="Navegação principal"><a href="../index.html#inicio">Início</a><a href="todas-redes.html">Todas as redes</a><a href="guia-de-redes.html" aria-current="page">Guia de redes</a><a href="campo.html">Campo</a><a href="industria-4-0.html">Indústria 4.0</a></nav><details class="mobile-menu"><summary aria-label="Menu de navegação"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></summary><nav aria-label="Menu de navegação"><a href="../index.html#inicio">Início</a><a href="todas-redes.html">Todas as redes</a><a href="guia-de-redes.html" aria-current="page">Guia de redes</a><a href="campo.html">Campo</a><a href="industria-4-0.html">Indústria 4.0</a></nav></details> <a class="github-link" href="https://github.com/iagofagundes" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub de Iago Fagundes" title="GitHub de Iago Fagundes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.31-1.68-1.31-1.68-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.79 2.75 1.27 3.42.97.11-.76.41-1.27.75-1.57-2.61-.3-5.35-1.31-5.35-5.82 0-1.29.46-2.34 1.21-3.17-.12-.3-.52-1.5.12-3.12 0 0 .99-.32 3.25 1.21a11.3 11.3 0 0 1 5.92 0c2.26-1.53 3.25-1.21 3.25-1.21.64 1.62.24 2.82.12 3.12.76.83 1.21 1.88 1.21 3.17 0 4.52-2.74 5.52-5.36 5.81.42.36.79 1.08.79 2.18 0 1.57-.01 2.84-.01 3.22 0 .31.21.68.81.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+    </header>
+    <main class="network-guide">
+        <section class="page-hero">
+            <h1>Guia de <span>redes</span></h1>
+            <p>Explore como as equipes colaboram, como as máquinas se comunicam e quais conexões dão suporte à operação.</p>
+        </section>
+        <div class="page-content catalog-page-content">
+            <nav class="toc guide-topics" aria-label="Temas do guia">
+                <a href="#colaborativas">Redes colaborativas</a>
+                <a href="#industriais">Redes industriais</a>
+                <a href="#locais">Redes locais</a>
+            </nav>
+            <section class="guide-chapter" id="colaborativas" aria-labelledby="titulo-colaborativas">
+                <h2 id="titulo-colaborativas">Redes colaborativas</h2>
+                <div class="intro-grid">
+                    <h3>Como funciona?</h3>
+                    <div>
+                        <p>No contexto deste guia, uma rede colaborativa é formada por pessoas, equipes e organizações que combinam responsabilidades e usam ferramentas em comum. Pode reunir setores de uma fábrica ou incluir parceiros externos, como fornecedores.</p>
+                        <nav class="toc" aria-label="Nesta página">
+                            <a href="#equipes">Responsabilidades</a>
+                            <a href="#modelos">Tipos de colaboração</a>
+                            <a href="#exemplo">Caso prático</a>
+                            <a href="#organizacao">Organização e acesso</a>
+                            <a href="#implantacao">Como implantar</a>
+                        </nav>
+                    </div>
+                </div>
+                <section class="topic" id="equipes">
+                    <div class="topic-lede"><h3>Quem participa?</h3></div>
+                    <div class="topic-body">
+                        <div class="info-card"><h4>Produção</h4><p>Registra ocorrências, informa o impacto na linha e combina a janela de parada.</p></div>
+                        <div class="info-card"><h4>Manutenção</h4><p>Consulta o histórico, prioriza ordens de serviço e registra a causa e o reparo.</p></div>
+                        <div class="info-card"><h4>Qualidade</h4><p>Identifica lotes afetados, documenta inspeções e registra a liberação do produto.</p></div>
+                        <div class="info-card"><h4>Engenharia e gestão</h4><p>Acompanham indicadores e usam o histórico para priorizar melhorias e recursos.</p></div>
+                    </div>
+                </section>
+                <section class="topic" id="modelos">
+                    <div class="topic-lede"><h3>Onde a colaboração acontece?</h3></div>
+                    <div class="topic-body">
+                        <div class="info-card"><h4>Entre turnos</h4><p>O turno que sai registra ocorrências, ações pendentes e condições da linha. Quem assume confirma a leitura e dá continuidade às tarefas.</p></div>
+                        <div class="info-card"><h4>Entre setores</h4><p>Produção, manutenção e qualidade consultam os mesmos registros para decidir quando intervir, inspecionar um lote ou retomar a operação.</p></div>
+                        <div class="info-card"><h4>Entre empresas</h4><p>A fábrica e um fornecedor podem compartilhar previsões, pedidos, prazos e evidências de qualidade em um portal com acesso por perfil.</p></div>
+                        <div class="info-card"><h4>Em projetos</h4><p>Engenharia, operação e integradores revisam diagramas e procedimentos em um repositório com controle de versões e aprovação.</p></div>
+                    </div>
+                </section>
+                <section class="topic" id="exemplo">
+                    <div class="topic-lede"><h3>Do alarme <span>à ordem de serviço</span></h3></div>
+                    <div>
+                        <ol class="guide-list">
+                            <li><strong>Medição.</strong> Um sensor mede a vibração de um motor. A <a href="#industriais">rede industrial</a> leva o dado ao controlador lógico programável (CLP).</li>
+                            <li><strong>Supervisão.</strong> O sistema supervisório apresenta o alarme com o horário e a identificação do motor.</li>
+                            <li><strong>Coordenação.</strong> A manutenção abre uma ordem de serviço e combina a parada com a produção. A qualidade verifica se há lotes afetados.</li>
+                            <li><strong>Registro.</strong> A manutenção documenta o reparo, a produção confirma o retorno da linha e as equipes consultam o histórico na próxima ocorrência.</li>
+                        </ol>
+                        <div class="callout">
+                            <strong>O que fica no registro compartilhado</strong>
+                            <p>Motor M-07, linha 2 · Alarme de vibração às 08h12 · Ordem de serviço 184 · Responsável pela inspeção definido · Parada combinada para 10h · Situação atualizada após o reparo.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="topic" id="organizacao">
+                    <div class="topic-lede"><h3>Como organizar a colaboração?</h3></div>
+                    <div class="topic-body">
+                        <div class="info-card"><h4>Ferramentas</h4><p>Use painéis para indicadores, um sistema de manutenção para ordens de serviço e documentos compartilhados para procedimentos.</p></div>
+                        <div class="info-card"><h4>Dados e acesso</h4><p>Identifique equipamento, horário, unidade de medida e origem do dado. Defina quem pode consultar, editar ou aprovar cada registro.</p></div>
+                        <div class="info-card"><h4>Benefícios</h4><p>O histórico compartilhado facilita a passagem de turno, a rastreabilidade e o acompanhamento dos prazos.</p></div>
+                        <div class="info-card"><h4>Limitações</h4><p>Dados desatualizados e responsabilidades indefinidas atrasam decisões. Cada ocorrência deve ter responsável, prazo e situação registrados.</p></div>
+                    </div>
+                </section>
+                <section class="topic" id="implantacao">
+                    <div class="topic-lede"><h3>Como implantar e acompanhar?</h3></div>
+                    <div>
+                        <ol class="guide-list">
+                            <li><strong>Escolha um fluxo.</strong> Comece com uma tarefa que envolve mais de uma equipe, como a passagem de turno ou o tratamento de uma falha.</li>
+                            <li><strong>Combine papéis e prazos.</strong> Defina quem registra, quem responde, quem aprova e como encaminhar situações urgentes.</li>
+                            <li><strong>Defina onde cada informação fica.</strong> O sistema de manutenção guarda a ordem de serviço, o painel apresenta os indicadores e o repositório versiona os procedimentos. Mensagens podem avisar sobre mudanças e encaminhar para o registro oficial.</li>
+                            <li><strong>Revise os resultados.</strong> Acompanhe o tempo até o primeiro atendimento, a proporção de ordens concluídas no prazo e a frequência de ocorrências repetidas.</li>
+                        </ol>
+                    </div>
+                </section>
+            </section>
+            <section class="guide-chapter" id="industriais" aria-labelledby="titulo-industriais">
+                <h2 id="titulo-industriais">Redes industriais</h2>
+                <p class="guide-chapter-intro">Sensores, atuadores, controladores e supervisórios trocam dados para medir e controlar o processo.</p>
+                <div class="category-focus">
+                    <div class="category-focus-heading">
+                        <p class="category-focus-label">FOCO DESTA PÁGINA</p>
+                        <h3>Configurar, testar e acompanhar</h3>
+                    </div>
+                    <p>Na instalação, confira as versões e os nomes dos equipamentos, valide a topologia e teste a redundância. Durante o comissionamento, acompanhe os alarmes e resolva os problemas antes da operação.</p>
+                </div>
+                <div class="intro-grid">
+                    <div>
+                        <div class="kicker">ESCOLHA DO PROTOCOLO</div>
+                        <h3>Qual rede combina<br><span>com o processo?</span></h3>
+                    </div>
+                    <div>
+                        <p>Esses protocolos podem usar Ethernet, mas se comunicam de maneiras diferentes. Considere o tempo de ciclo, a sincronização, os equipamentos já instalados e o que a aplicação precisa fazer.</p>
+                        <div class="toc"><a href="#comparacao">Comparar protocolos</a><a href="#operacao">Projeto e diagnóstico</a><a href="#profinet">PROFINET</a><a href="#ethernetip">EtherNet/IP</a><a
+                                href="#modbus">Modbus TCP</a><a href="#ethercat">EtherCAT</a></div>
+                    </div>
+                </div>
+                <section class="topic" id="comparacao">
+                    <div class="topic-lede"><h3>Protocolos por aplicação</h3></div>
+                    <div class="topic-body">
+                        <div class="info-card"><h4><a href="#profinet">PROFINET</a></h4><p>Controle de máquinas e E/S distribuídas. Confira os recursos de tempo real disponíveis no controlador e nos dispositivos.</p></div>
+                        <div class="info-card"><h4><a href="#ethernetip">EtherNet/IP</a></h4><p>Integração de controladores, inversores e dispositivos que usam CIP. Valide a compatibilidade e os intervalos de atualização.</p></div>
+                        <div class="info-card"><h4><a href="#modbus">Modbus TCP</a></h4><p>Leitura e escrita de dados em medidores, inversores e sistemas de supervisão. Confira o mapa de registradores de cada equipamento.</p></div>
+                        <div class="info-card"><h4><a href="#ethercat">EtherCAT</a></h4><p>Movimento sincronizado em robótica e sistemas com vários eixos. Valide a sincronização e o tempo de ciclo exigidos pelo processo.</p></div>
+                    </div>
+                </section>
+                <div class="connector-section">
+                    <div class="kicker">CONECTORES MAIS USADOS</div>
+                    <h3>Do painel até o equipamento.</h3>
+                    <div class="connector-gallery">
+                        <div class="connector-card">
+                            <img src="../assets/connectors/rj45.jpg" alt="Conectores RJ45 transparentes vistos de vários ângulos" loading="lazy">
+                            <div>
+                                <h4>RJ45</h4>
+                                <p>Comum dentro de painéis, switches e equipamentos Ethernet protegidos.</p>
+                                <a href="https://commons.wikimedia.org/wiki/File:Conectores_RJ-45.jpg" target="_blank" rel="noopener">Foto: Emilio J. Rodríguez Posada · CC BY-SA 4.0</a>
+                            </div>
+                        </div>
+                        <div class="connector-card">
+                            <img src="../assets/connectors/m12.jpg" alt="Conjunto de conectores industriais circulares M12" loading="lazy">
+                            <div>
+                                <h4>M12</h4>
+                                <p>Formato circular robusto para máquinas, sensores e ambientes industriais.</p>
+                                <a href="https://commons.wikimedia.org/wiki/File:M12_-_A.jpg" target="_blank" rel="noopener">Foto: Riep · CC BY-SA 4.0</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="profinet">
+                    <div class="topic-lede"><span class="topic-number">01 / REAL TIME</span>
+                        <h3>PROFINET<br><span>responde.</span></h3>
+                    </div>
+                    <div>
+                        <p>Baseado em Ethernet industrial, conecta controladores, sensores, atuadores e inversores em
+                            topologias estrela, linha ou anel.</p>
+                        <div class="topic-body">
+                            <div class="info-card">
+                                <h4>Cabeamento</h4>
+                                <p>Par trançado blindado, RJ45 ou M12. Fibra pode atender ambientes e distâncias
+                                    específicas.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Tempo real</h4>
+                                <p>RT atende respostas rápidas. IRT acrescenta sincronização isócrona para tarefas mais
+                                    rigorosas.</p>
+                            </div>
+                        </div>
+                        <div class="spec-strip">
+                            <div><strong>100 Mbps</strong><span>velocidade comum</span></div>
+                            <div><strong>RT / IRT</strong><span>classes de comunicação</span></div>
+                            <div><strong>Anel</strong><span>redundância possível</span></div>
+                            <div><strong>1 Gbps</strong><span>implementações</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="ethernetip">
+                    <div class="topic-lede"><span class="topic-number">02 / CIP</span>
+                        <h3>EtherNet/IP<br><span>conecta.</span></h3>
+                    </div>
+                    <div>
+                        <p>Usa Ethernet, TCP/IP e UDP/IP para levar o Common Industrial Protocol aos controladores e
+                            dispositivos de automação.</p>
+                        <div class="topic-body">
+                            <div class="info-card">
+                                <h4>TCP e UDP</h4>
+                                <p>TCP atende mensagens explícitas. UDP ajuda em mensagens de comunicação mais críticas ao
+                                    tempo.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Arquitetura</h4>
+                                <p>Estrela, linha ou anel; cobre ou fibra; RJ45 e M12 em ambientes industriais.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="modbus">
+                    <div class="topic-lede"><span class="topic-number">03 / PORTA 502</span>
+                        <h3>Modbus TCP<br><span>traduz.</span></h3>
+                    </div>
+                    <div>
+                        <p>Leva a simplicidade do Modbus para uma rede Ethernet. O dispositivo usa IP, porta 502 e uma
+                            mensagem com identificador de transação.</p>
+                        <div class="callout"><strong>Quando usar?</strong>
+                            <p>É uma ponte prática entre equipamentos novos e legados, especialmente em supervisão e
+                                integração. O desempenho, porém, depende da arquitetura TCP/IP.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="ethercat">
+                    <div class="topic-lede"><span class="topic-number">04 / MOVIMENTO</span>
+                        <h3>EtherCAT<br><span>sincroniza.</span></h3>
+                    </div>
+                    <div>
+                        <p>Cada dispositivo lê e insere seus dados diretamente no quadro durante a passagem. Isso reduz
+                            espera e permite sincronização em microssegundos, muito útil para robótica, CNC e acionamentos.
+                        </p>
+                    </div>
+                </div>
+                <section class="topic" id="operacao">
+                    <div class="topic-lede"><h3>Projeto, segurança e diagnóstico</h3></div>
+                    <div>
+                        <ol class="guide-list">
+                            <li><strong>Projete.</strong> Registre a topologia, os equipamentos e o endereçamento. Compare cobre e fibra conforme a distância e a interferência. Defina o tempo de ciclo e o tempo de recuperação tolerados.</li>
+                            <li><strong>Proteja.</strong> Separe a rede corporativa (TI) da rede de automação (OT). Controle as conexões entre elas, restrinja permissões e mantenha cópias testadas das configurações e dos programas.</li>
+                            <li><strong>Diagnostique.</strong> Confira a alimentação e os indicadores de link, consulte os alarmes e verifique cabos, endereços e parâmetros. Registre quando a falha começou e quais equipamentos foram afetados.</li>
+                            <li><strong>Valide.</strong> Em ambiente de teste ou parada programada, meça os tempos de resposta e confira o comportamento da rede e da máquina quando um enlace falha.</li>
+                        </ol>
+                        <p><a href="https://csrc.nist.gov/pubs/sp/800/82/r3/final">Referência para segurança de OT · NIST SP 800-82 Rev. 3</a></p>
+                        <p>Veja como as equipes usam os dados gerados pela automação no <a href="#exemplo">caso prático de redes colaborativas</a>.</p>
+                    </div>
+                </section>
+            </section>
+            <section class="guide-chapter" id="locais" aria-labelledby="titulo-locais">
+                <h2 id="titulo-locais">Redes locais</h2>
+                <p class="guide-chapter-intro">Ethernet, Wi-Fi e fibra óptica conectam dispositivos e sistemas em uma área como um laboratório, escritório ou fábrica.</p>
+                <div class="category-focus">
+                    <div class="category-focus-heading">
+                        <p class="category-focus-label">FOCO DESTA PÁGINA</p>
+                        <h3>Uma boa rede começa no projeto</h3>
+                    </div>
+                    <p>Na instalação, identifique os cabos, separe o tráfego administrativo do industrial e deixe espaço para futuras conexões. Aterramento e documentação também facilitam a manutenção.</p>
+                </div>
+                <div class="intro-grid">
+                    <div>
+                        <div class="kicker">POR ONDE COMEÇAR</div>
+                        <h3>Antes do dado<br><span>chegar ao destino.</span></h3>
+                    </div>
+                    <div>
+                        <p>Em uma rede local, o sinal sai de um equipamento, atravessa um meio e chega ao destino. Para comparar as opções, observe o cabeamento, o tipo de sinal, o acesso ao meio e o desempenho.</p>
+                        <div class="toc"><a href="#ethernet">01 Ethernet</a><a href="#wifi">02 Wi-Fi</a><a href="#fibra">03
+                                Fibra óptica</a></div>
+                    </div>
+                </div>
+                <div class="connector-section">
+                    <div class="kicker">CONECTORES MAIS USADOS</div>
+                    <h3>Você reconhece esses conectores?</h3>
+                    <div class="connector-gallery">
+                        <div class="connector-card">
+                            <img src="../assets/connectors/rj45.jpg" alt="Conectores RJ45 transparentes vistos de vários ângulos" loading="lazy">
+                            <div>
+                                <h4>RJ45</h4>
+                                <p>Usado em cabos Ethernet de cobre, como Cat5e, Cat6 e Cat6A.</p>
+                                <a href="https://commons.wikimedia.org/wiki/File:Conectores_RJ-45.jpg" target="_blank" rel="noopener">Foto: Emilio J. Rodríguez Posada · CC BY-SA 4.0</a>
+                            </div>
+                        </div>
+                        <div class="connector-card">
+                            <img src="../assets/connectors/fibra-lc.jpg" alt="Par de conectores LC em um cabo de fibra óptica laranja" loading="lazy">
+                            <div>
+                                <h4>Fibra LC</h4>
+                                <p>Conector compacto encontrado em módulos ópticos, switches e enlaces de backbone.</p>
+                                <a href="https://commons.wikimedia.org/wiki/File:LC-optical-fiber-connector-hdr-0a.jpg" target="_blank" rel="noopener">Foto: Adamantios · CC BY-SA 3.0</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="ethernet">
+                    <div class="topic-lede"><span class="topic-number">01 / IEEE 802.3</span>
+                        <h3>Ethernet<br><span>sem mistério.</span></h3>
+                    </div>
+                    <div>
+                        <p>A Ethernet organiza a comunicação em quadros e usa endereços MAC para identificar os
+                            dispositivos. Em uma rede moderna, os equipamentos se conectam a switches e trabalham em
+                            full-duplex, com menos colisões e mais previsibilidade.</p>
+                        <div class="topic-body">
+                            <div class="info-card">
+                                <h4>Físico</h4>
+                                <p>Par trançado UTP/STP Cat5e, Cat6 ou Cat6A. RJ45 no cobre; LC e SC na fibra. A topologia
+                                    mais comum é a estrela.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Sinal</h4>
+                                <p>Sinais elétricos no cobre e luminosos na fibra. PoE pode transportar energia e dados no
+                                    mesmo cabo.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Quadro</h4>
+                                <p>Origem, destino, dados e verificação CRC. A camada de enlace usa MAC para endereçar cada
+                                    dispositivo.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Aplicação</h4>
+                                <p>Conecta redes corporativas, supervisão e integração de sistemas industriais.</p>
+                            </div>
+                        </div>
+                        <div class="spec-strip">
+                            <div><strong>1–10 Gbps</strong><span>velocidade comum</span></div>
+                            <div><strong>100 m</strong><span>segmento em cobre</span></div>
+                            <div><strong>Estrela</strong><span>topologia típica</span></div>
+                            <div><strong>PoE</strong><span>energia opcional</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="wifi">
+                    <div class="topic-lede"><span class="topic-number">02 / IEEE 802.11</span>
+                        <h3>Wi-Fi<br><span>em movimento.</span></h3>
+                    </div>
+                    <div>
+                        <p>O Wi-Fi troca o cabo por radiofrequência. É útil quando mobilidade, instalação rápida ou acesso
+                            de dispositivos móveis pesam mais que a previsibilidade absoluta do meio físico.</p>
+                        <div class="topic-body">
+                            <div class="info-card">
+                                <h4>Bandas</h4>
+                                <p>2,4, 5 e 6 GHz, dependendo do padrão. Wi-Fi 4, 5, 6, 6E e 7 têm capacidades diferentes.
+                                </p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Acesso</h4>
+                                <p>CSMA/CA tenta evitar colisões antes de transmitir. Confirmações e retransmissões aumentam
+                                    a confiabilidade.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="topic" id="fibra">
+                    <div class="topic-lede"><span class="topic-number">03 / BACKBONE</span>
+                        <h3>Fibra<br><span>sem ruído.</span></h3>
+                    </div>
+                    <div>
+                        <p>Na fibra, pulsos de luz transportam informação por filamentos de vidro ou plástico. A multimodo
+                            atende distâncias menores; a monomodo alcança dezenas de quilômetros.</p>
+                        <div class="callout"><strong>Por que escolher?</strong>
+                            <p>Quando a instalação tem muito ruído eletromagnético, grandes distâncias ou precisa de alta
+                                capacidade, a fibra reduz interferências e aumenta a margem da rede.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="page-foot">
+        <p>SENAI · Cibersistemas para Automação</p>
+        <a href="todas-redes.html">Explorar o catálogo de tecnologias →</a>
+    </footer>
+</body>
+</html>
