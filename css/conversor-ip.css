@@ -1,0 +1,73 @@
+.converter {
+    width: min(950px, 92vw);
+    margin: 0 auto;
+    padding: clamp(30px, 6vw, 68px) 0 32px;
+}
+.converter h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin: 0 0 14px }
+.converter-intro { margin: 0 0 30px; color: var(--muted) }
+.converter-panel {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: clamp(14px, 3vw, 24px);
+}
+.converter label { display: block; font-weight: 700; margin-bottom: 8px }
+.converter-input { display: flex; flex-wrap: wrap; gap: 10px }
+.converter input, .converter select {
+    flex: 1 1 200px;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    font: 1rem var(--mono);
+    color: var(--ink);
+}
+.converter select { max-width: 100%; margin-bottom: 16px; font-family: var(--sans) }
+.converter input[aria-invalid="true"] { border-color: #a32222 }
+.converter button {
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 10px 16px;
+    background: var(--ink);
+    color: #fff;
+    cursor: pointer;
+    font: 600 0.95rem var(--sans);
+}
+.converter button:hover { background: #174f81 }
+.converter :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+#ip-hint, #hex-hint, #ip-error, #converter-status { font-size: 0.875rem; margin: 10px 0 0 }
+#ip-hint, #hex-hint { color: var(--muted) }
+#ip-error { color: #a32222 }
+#ip-error:empty { margin: 0 }
+.converter-results:not([hidden]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 14px;
+    margin-top: 14px;
+}
+.converter-output {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 14px 8px;
+}
+.converter-output[hidden] { display: none }
+.converter h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+.converter-output button { background: var(--cream); color: var(--ink); padding: 7px 10px }
+.converter-output button:hover { background: var(--lime) }
+.converter-output code {
+    grid-column: 1 / -1;
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 12px;
+    overflow-wrap: anywhere;
+    font: clamp(0.75rem, 1.65vw, 1.05rem) var(--mono);
+}
+@media (max-width: 650px) {
+    .converter-results:not([hidden]) { grid-template-columns: minmax(0, 1fr) }
+}
